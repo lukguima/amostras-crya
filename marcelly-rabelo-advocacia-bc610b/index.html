@@ -11,13 +11,13 @@
 <meta property="og:title" content="Marcelly Rabelo Advocacia | Advocacia em Belém (demonstração)">
 <meta property="og:description" content="Demonstração de como o site de Marcelly Rabelo Advocacia poderia ser, criada pela Crya. Não é o site oficial.">
 <meta property="og:url" content="https://lukguima.github.io/amostras-crya/marcelly-rabelo-advocacia-bc610b/">
-<meta property="og:image" content="https://lukguima.github.io/amostras-crya/marcelly-rabelo-advocacia-bc610b/og.jpg">
+<meta property="og:image" content="https://lukguima.github.io/amostras-crya/marcelly-rabelo-advocacia-bc610b/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Marcelly Rabelo Advocacia | Advocacia em Belém (demonstração)">
 <meta name="twitter:description" content="Demonstração de como o site de Marcelly Rabelo Advocacia poderia ser, criada pela Crya. Não é o site oficial.">
-<meta name="twitter:image" content="https://lukguima.github.io/amostras-crya/marcelly-rabelo-advocacia-bc610b/og.jpg">
+<meta name="twitter:image" content="https://lukguima.github.io/amostras-crya/marcelly-rabelo-advocacia-bc610b/og.jpg?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -187,15 +187,169 @@ footer.rodape .wrap{display:flex;justify-content:space-between;gap:20px;flex-wra
   .g4 figure:nth-child(4){grid-column:span 2}
 }
 </style>
+<style id="crya-ajustes">
+/* ---- ajustes sobre o modelo (gerado por corrigir_paginas.py; não editar na página) ---- */
+html{-webkit-text-size-adjust:100%}
+*{font-variant-numeric:lining-nums!important}                  /* 71 deixa de parecer "7I" nesta fonte ("font:" zera isto, daí o !important) */
+.nb{white-space:nowrap;font-style:normal}
+h1 .ln{padding-bottom:.18em;margin-bottom:-.18em}              /* g, p e ç da última linha não são cortados */
+h1,h2{text-wrap:balance}
+p,li,.numeros span{text-wrap:pretty}                           /* evita uma palavra sozinha na última linha */
+.btn{white-space:nowrap}
+.eyebrow::before{flex:none}
+
+/* faixa de demonstração e recado: quem fala é a Crya, por isso têm cor própria */
+.demo{display:flex;align-items:center;justify-content:center;gap:8px 20px;padding:8px 16px;background:#0D1B2A;color:#C3D0DF;font-size:12.5px;line-height:1.45;text-align:left}
+.demo-btn,.demo a.demo-btn{flex:none;padding:8px 16px;border-radius:999px;background:#00F5D4;color:#06251F;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .3s}
+.demo a.demo-btn:hover{background:#fff}
+
+/* topo: o nome quebra em linhas e o topo cresce junto, em vez de entrar por baixo da faixa */
+header{transition:border-color .3s,transform .35s var(--ease)}
+header.fora{transform:translateY(-101%)}                       /* sai de cena quando começa o recado da Crya */
+.topo{height:auto;min-height:76px;gap:28px;padding-top:12px;padding-bottom:12px}
+.marca{min-width:0}
+.marca>span:last-child{min-width:0}
+.marca b{line-height:1.12;overflow-wrap:break-word}
+.marca small{display:block;margin-top:4px;line-height:1.35}
+.marca .lg.mono.m3{font-size:14.5px;letter-spacing:.02em}
+.marca .lg:not(.mono){border-radius:7px}                        /* o círculo cortava as pontas do logo */
+nav{flex:none}
+.hero{min-height:calc(100vh - 128px)}
+
+@media (min-width:901px){
+  .hero-foto img{position:absolute;inset:0}                    /* foto comprida não estica mais o topo: a primeira tela cabe na janela */
+  .marca .lg:not(.mono){display:grid;place-items:center;width:auto;min-width:46px;max-width:92px}
+  .marca .lg:not(.mono) img{width:auto;height:44px;max-width:90px}
+}
+
+/* página sem foto: a placa do escritório ocupa o lugar da foto */
+.hero.sem-foto{display:grid;grid-template-columns:1.05fr .95fr;min-height:min(calc(100vh - 128px),740px);border-bottom:0}
+.hero.sem-foto .hero-txt{padding:60px clamp(32px,4.4vw,72px) 60px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
+.hero.sem-foto h1{max-width:none;margin:26px 0 24px;font-size:clamp(44px,5.2vw,76px)}
+.hero.sem-foto .lead{max-width:480px}
+.hero.sem-foto .nota,.hero.sem-foto + .sec-num{display:none}
+.hero.sem-foto ~ #atuacao{padding-top:clamp(72px,9vw,124px)!important}
+.placa{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:34px;padding:clamp(36px,4.2vw,64px);background:var(--navy-d);color:var(--on-d)}
+.placa-mono{position:absolute;top:-.13em;right:-.03em;font:500 clamp(230px,25vw,380px)/1 var(--serif);letter-spacing:-.05em;color:#fff;opacity:.08;pointer-events:none;-webkit-user-select:none;user-select:none}
+.placa-logo{width:clamp(132px,16vw,220px);height:auto;margin-bottom:auto;border-radius:4px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}
+.placa-nota{position:relative;display:flex;align-items:flex-end;gap:22px}
+.placa-nota b{font:500 clamp(92px,9.6vw,136px)/.72 var(--serif);letter-spacing:-.03em;color:#fff}
+.placa-est{display:block;font-size:19px;letter-spacing:5px;line-height:1;color:#fff}
+.placa-nota p{margin-top:10px;max-width:230px;font-size:14px;line-height:1.45;color:var(--on-d)}
+.placa dl{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:22px 34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.2)}
+.placa dt{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-d)}
+.placa dd{margin-top:7px;font-size:15px;line-height:1.55;color:#fff}
+
+/* fotos: rosto e letreiro ficam na parte de cima da foto; legenda sempre legível */
+.galeria img{object-position:50% 25%}
+.galeria figure::after{content:"";position:absolute;inset:auto 0 0;height:96px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.62));pointer-events:none}
+.galeria figcaption{z-index:1;right:16px;line-height:1.35}
+
+/* avaliações: 4 ou 5 cartões fecham a grade sem buraco */
+.cartao footer{flex-wrap:wrap;gap:4px 12px}
+.cartao footer span{white-space:nowrap}
+@media (min-width:901px){
+  .cartoes{grid-template-columns:repeat(6,1fr)}
+  .cartao{grid-column:span 2}
+  .cartao:nth-child(4):nth-last-child(2),.cartao:nth-child(5):last-child,
+  .cartao:first-child:nth-last-child(4),.cartao:first-child:nth-last-child(4)~.cartao,
+  .cartao:first-child:nth-last-child(2),.cartao:first-child:nth-last-child(2)~.cartao{grid-column:span 3}
+}
+
+/* contato */
+.hr{display:block}
+.contato iframe{background:#E7EAEC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A949E' stroke-width='1.3'%3E%3Cpath d='M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") 50% 50%/44px no-repeat}
+@media (min-width:901px){
+  .contato.sem-mapa{grid-template-columns:1fr}
+  .contato.sem-mapa .info{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(40px,7vw,110px)}
+  .contato.sem-mapa h2{grid-column:1;grid-row:1/span 2;margin:0}
+  .contato.sem-mapa .acoes{grid-column:1;grid-row:3;margin-top:32px}
+  .contato.sem-mapa .linha{grid-column:2}
+}
+
+/* botão flutuante: não aparece onde já há um botão igual à vista (ver o script no fim da página) */
+.zap{transition:transform .3s var(--ease),opacity .3s,visibility .3s;box-shadow:0 0 0 2px rgba(255,255,255,.6),0 10px 30px rgba(0,0,0,.3);animation:zap-chega .3s 1.2s backwards}
+.zap.fora{opacity:0;visibility:hidden;transform:scale(.7)}
+@keyframes zap-chega{from{opacity:0;visibility:hidden}}
+
+/* recado da Crya para quem cuida do escritório */
+.cq{position:relative;z-index:1;padding:0 0 clamp(64px,8vw,112px);background:#0D1B2A;color:#C3D0DF;font:400 16.5px/1.6 var(--sans)}
+.cq-in{max-width:var(--max);margin:0 auto;padding:0 var(--pad);display:grid;grid-template-columns:1.1fr .9fr;gap:0 clamp(48px,7vw,104px)}
+.cq-fim{grid-column:1/-1;margin-bottom:clamp(44px,6vw,80px);padding:20px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:14px;color:#9FB3C8}
+.cq h2{font:600 clamp(29px,3.5vw,46px)/1.14 var(--sans);letter-spacing:-.025em;color:#fff;margin-bottom:20px}
+.cq h2 span{display:block;color:#00F5D4}
+.cq-col>p{max-width:520px}
+.cq-preco{margin:34px 0 30px;padding:24px 0 0;border-top:1px solid rgba(255,255,255,.14)}
+.cq-rot{font-size:14px;color:#9FB3C8}
+.cq-valor{margin-top:2px;font-size:19px;color:#fff}
+.cq-valor b{display:inline-block;margin-left:4px;font-size:clamp(44px,5vw,60px);font-weight:600;line-height:1.1;letter-spacing:-.035em;white-space:nowrap}
+.cq-ate{margin-top:6px}
+.cq-ate:empty{display:none}
+.cq-btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:17px 30px;border-radius:999px;background:#00F5D4;color:#06251F;font-weight:600;font-size:16.5px;line-height:1.3;transition:background .3s,transform .3s var(--ease)}
+.cq-btn:hover{background:#fff;transform:translateY(-2px)}
+.cq-btn svg{width:20px;height:20px;flex:none}
+.cq-nota{margin-top:16px;font-size:14px;color:#9FB3C8}
+.cq-passos{list-style:none;counter-reset:cq;align-self:center}
+.cq-passos li{counter-increment:cq;position:relative;padding:26px 0 26px 62px;border-top:1px solid rgba(255,255,255,.14)}
+.cq-passos li:first-child{border-top:0}
+.cq-passos li::before{content:counter(cq);position:absolute;left:0;top:26px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(0,245,212,.55);color:#00F5D4;display:grid;place-items:center;font-weight:600;font-size:16px}
+.cq-passos b{display:block;color:#fff;font-weight:600;font-size:18.5px;line-height:1.35}
+.cq-passos span{display:block;margin-top:5px;font-size:15.5px}
+.cq a:focus-visible,.demo a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+@media (max-width:900px){
+  .hero,.hero.sem-foto{min-height:0}
+  .hero.sem-foto{grid-template-columns:1fr}
+  .hero-foto{height:50vh;min-height:300px;max-height:460px}
+  .hero-txt{padding:38px var(--pad) 34px}
+  .hero.sem-foto .hero-txt{padding:38px var(--pad) 48px}
+  h1,.hero.sem-foto h1{margin:20px 0 18px}
+  .acoes,.hero.sem-foto .acoes{margin-top:28px}
+  .nota{margin-top:34px;padding-top:24px}
+  .placa{gap:28px;padding:44px var(--pad) 40px}
+  .placa-logo{margin-bottom:6px;width:112px}
+  .placa-mono{display:none}                                    /* no celular ele ficava por trás da nota */
+  section{padding:72px 0}
+  .sec-num{padding:0 0 68px}
+  .sec-num .rep,.sec-num.so-rep{display:none}                  /* a nota e o total de avaliações já estão logo acima */
+  .numeros .rep+div{border-top:0}
+  .sec-cab{gap:14px;margin-bottom:38px}
+  .numeros div,.numeros div:first-child{padding:26px 0}
+  .area{padding:32px 26px 34px}
+  .area h3{margin:20px 0 10px}
+  .passos{gap:34px}
+  .contato .info{padding:36px 24px}
+  .contato iframe{min-height:300px}
+  .cq-in{grid-template-columns:1fr}
+  .cq-passos{margin-top:44px;align-self:auto}
+}
+@media (max-width:600px){
+  .demo{justify-content:space-between;gap:12px;padding:8px 14px;font-size:11.5px}
+  .demo-nome{display:none}
+  .demo a.demo-btn{padding:11px 14px;font-size:12px}
+  .topo{min-height:66px;gap:14px;padding-top:10px;padding-bottom:10px}
+  .marca .lg{width:42px;height:42px}
+  .marca b{font-size:18.5px}
+  .marca small{font-size:10.5px;letter-spacing:.08em}
+  nav .btn{width:44px;height:44px;padding:0;gap:0;justify-content:center;border-radius:50%;font-size:0}
+  nav .btn svg{width:21px;height:21px}
+  .eyebrow{font-size:11.5px;letter-spacing:.16em}
+  .acoes .btn{flex:1 1 100%;justify-content:center;padding-top:15px;padding-bottom:15px}
+  .placa dl{grid-template-columns:1fr;gap:18px}
+  .placa-nota{gap:16px}
+  .cq-btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}header,.zap{transition:none}.zap{animation:none}}
+</style>
 <noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
-<div class="demo">Demonstração criada pela Crya para Marcelly Rabelo Advocacia. Não é o site oficial. <a href="https://crya.app.br">crya.app.br</a></div>
+<div class="demo"><span class="demo-txt">Demonstração criada pela Crya<span class="demo-nome"> para Marcelly Rabelo Advocacia</span>. Não é o site oficial. <a href="https://crya.app.br">crya.app.br</a></span><a class="demo-btn" href="#quero-este-site">Quero este site no ar</a></div>
 
 <header id="topo">
   <div class="wrap topo">
-    <a href="#" class="marca"><span class="lg mono" aria-hidden="true">MR</span><span><b>Marcelly Rabelo Advocacia</b><small>Advocacia</small></span></a>
+    <a href="#" class="marca"><span class="lg mono" aria-hidden="true">MR</span><span><b>Marcelly Rabelo Advocacia</b><small>Belém, PA</small></span></a>
     <nav>
       <a class="lk" href="#atuacao">Atuação</a>
       
@@ -218,10 +372,16 @@ footer.rodape .wrap{display:flex;justify-content:space-between;gap:20px;flex-wra
     </div>
     <div class="nota rv"><strong>5,0</strong><div><div class="estrelas" aria-hidden="true">★★★★★</div><p>Média no Google, a partir de 45 avaliações de clientes.</p></div></div>
   </div>
-  
+  <!-- crya:placa -->
+  <div class="placa">
+    <span class="placa-mono" aria-hidden="true">MR</span>
+    <div class="placa-nota rv"><b>5,0</b><div><span class="placa-est" aria-hidden="true">★★★★★</span><p>Média no Google, a partir de 45 avaliações de clientes.</p></div></div>
+    <dl class="rv"><div><dt>Endereço</dt><dd>Entre Breves e&nbsp;- Rua Cesário Alvim, Av. Bernardo Sayão, 315&nbsp;- Cidade Velha, <span class="nb">Belém - PA</span>, <span class="nb">66023-170</span></dd></div><div><dt>Horário</dt><dd>Seg a Sex: <i class="nb">09:00–18:00</i><br>Sáb e Dom: fechado</dd></div></dl>
+  </div>
+  <!-- /crya:placa -->
 </div>
 
-<section>
+<section class="sec-num">
   <div class="wrap">
     <div class="numeros">
       <div class="rv"><b>5,0</b><span>de nota média no Google, a partir das avaliações de clientes</span></div>
@@ -282,9 +442,9 @@ footer.rodape .wrap{display:flex;justify-content:space-between;gap:20px;flex-wra
     <div class="contato rv">
       <div class="info">
         <h2>Vamos conversar<br>sobre o seu <em>caso</em>?</h2>
-        <div class="linha"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Endereço</small>Entre Breves e - Rua Cesário Alvim, Av. Bernardo Sayão, 315 - Cidade Velha, Belém - PA, 66023-170</div></div>
+        <div class="linha"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Endereço</small>Entre Breves e&nbsp;- Rua Cesário Alvim, Av. Bernardo Sayão, 315&nbsp;- Cidade Velha, <span class="nb">Belém - PA</span>, <span class="nb">66023-170</span></div></div>
         <div class="linha"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><div><small>WhatsApp e telefone</small>(91) 98444-0220</div></div>
-        <div class="linha"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horário</small>Seg a Sex: 09:00–18:00 · Sáb e Dom: fechado</div></div>
+        <div class="linha"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horário</small><span class="hr">Seg a Sex: <i class="nb">09:00–18:00</i></span><span class="hr">Sáb e Dom: fechado</span></div></div>
         <div class="acoes"><a class="btn" href="https://wa.me/5591984440220?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Falar com o escritório</a></div>
       </div>
       <iframe loading="lazy" title="Mapa do escritório" src="https://maps.google.com/maps?q=Marcelly%20Rabelo%20Advocacia%2C%20Entre%20Breves%20e%20-%20Rua%20Ces%C3%A1rio%20Alvim%2C%20Av.%20Bernardo%20Say%C3%A3o%2C%20315%20-%20Cidade%20Velha%2C%20Bel%C3%A9m%20-%20PA%2C%2066023-170&amp;z=16&amp;output=embed"></iframe>
@@ -293,8 +453,32 @@ footer.rodape .wrap{display:flex;justify-content:space-between;gap:20px;flex-wra
 </section>
 </main>
 
+<!-- crya:compra -->
+<aside class="cq" id="quero-este-site" aria-labelledby="cq-titulo">
+  <div class="cq-in">
+    <p class="cq-fim">Aqui termina a página de exemplo. Daqui para baixo é um recado da Crya para quem cuida do escritório.</p>
+    <div class="cq-col">
+      <h2 id="cq-titulo">Esta página foi feita para <span>Marcelly Rabelo Advocacia</span></h2>
+      <p>Sou o Lucas, da Crya. Montei este exemplo com as informações do perfil de vocês no Google. O site em si é presente meu: você paga só a implementação.</p>
+      <div class="cq-preco">
+        <p class="cq-rot">Implementação</p>
+        <p class="cq-valor">a partir de <b data-depois="R$ 750">R$ 490</b></p>
+        <p class="cq-ate" data-depois="">até 31/12/2026. Depois, a partir de <span class="nb">R$ 750</span>.</p>
+      </div>
+      <a class="cq-btn" href="https://wa.me/5583921514418?text=Ol%C3%A1%2C%20Lucas%21%20Vi%20a%20p%C3%A1gina%20de%20exemplo%20feita%20para%20Marcelly%20Rabelo%20Advocacia%20e%20quero%20este%20site%20no%20ar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Quero este site no ar</a>
+      <p class="cq-nota">Abre uma conversa comigo no WhatsApp. Se ficou com alguma dúvida, pode perguntar por lá.</p>
+    </div>
+    <ol class="cq-passos">
+      <li><b>Você me diz que quer</b><span>Uma mensagem no WhatsApp já basta.</span></li>
+      <li><b>Trocamos fotos e textos pelos seus</b><span>Você me manda o que quer usar na página.</span></li>
+      <li><b>O site vai ao ar no endereço de vocês</b><span>Sem a faixa de demonstração e sem este recado.</span></li>
+    </ol>
+  </div>
+</aside>
+<!-- /crya:compra -->
+
 <footer class="rodape">
-  <div class="wrap"><span>© Marcelly Rabelo Advocacia · Belém-PA · Conteúdo de caráter exclusivamente informativo.</span><span>Prévia de site feita pela <a href="https://crya.app.br" style="text-decoration:underline">Crya</a> · fotos e avaliações do perfil público no Google</span></div>
+  <div class="wrap"><span>© Marcelly Rabelo Advocacia · Belém-PA · Conteúdo de caráter exclusivamente informativo.</span><span>Prévia de site feita pela <a href="https://crya.app.br" style="text-decoration:underline">Crya</a> · avaliações do perfil público no Google</span></div>
 </footer>
 
 <a class="zap" href="https://wa.me/5591984440220?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
@@ -323,6 +507,31 @@ footer.rodape .wrap{display:flex;justify-content:space-between;gap:20px;flex-wra
   document.querySelectorAll('[data-par]').forEach(function(img){
     gsap.fromTo(img, {yPercent:-6, scale:1.12}, {yPercent:6, ease:'none', scrollTrigger:{trigger:img.parentNode, start:'top bottom', end:'bottom top', scrub:true}});
   });
+})();
+</script>
+<script id="crya-js">
+(function(){
+  /* A promoção vale até 31/12/2026, 23h59 de Brasília. Depois disso o valor muda sozinho; sem este script,
+     o texto da página já traz as duas datas e continua verdadeiro. */
+  if (Date.now() >= Date.UTC(2027, 0, 1, 3)) {
+    document.querySelectorAll('[data-depois]').forEach(function(el){ el.textContent = el.getAttribute('data-depois'); });
+  }
+  if (!('IntersectionObserver' in window)) return;
+  var topo = document.getElementById('topo'), recado = document.getElementById('quero-este-site'), zap = document.querySelector('.zap');
+  /* No recado quem fala é a Crya: o topo do escritório sai de cena, para ninguém tocar no WhatsApp errado. */
+  new IntersectionObserver(function(en){ topo.classList.toggle('fora', en[en.length - 1].isIntersecting); }, {rootMargin: '0px 0px -85% 0px'}).observe(recado);
+  /* O botão flutuante some enquanto o começo, o contato ou o recado estão à vista: lá já existe botão, e ele cobria texto. */
+  if (!zap) return;
+  var vistos = [];
+  zap.classList.add('fora');
+  var olho = new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      vistos = vistos.filter(function(x){ return x !== en.target; });
+      if (en.isIntersecting) vistos.push(en.target);
+    });
+    zap.classList.toggle('fora', vistos.length > 0);
+  });
+  document.querySelectorAll('.hero, .contato, .cq').forEach(function(el){ olho.observe(el); });
 })();
 </script>
 </body>
