@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Exemplo Advocacia;;;
+FN:Exemplo Advocacia
+ORG:Exemplo Advocacia
+TEL;TYPE=WORK,VOICE,PREF:+5583921514418
+URL:https://lukguima.github.io/amostras-crya/cartao-exemplo/
+NOTE:Dra. Nome Sobrenome\, OAB/PB 00.000. Dr. Nome Sobrenome\, OAB/PB 00.00
+ 0. Atuação: Trabalhista\, Família\, Empresarial.
+X-ABShowAs:COMPANY
+END:VCARD
