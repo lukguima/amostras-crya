@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica ITA multidisciplinar | Nutrição em Santo André (demonstração)</title>
+<meta name="description" content="Demonstração de como o site de Clínica ITA multidisciplinar poderia ser, criada pela Crya. Não é o site oficial.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Clínica ITA multidisciplinar | Nutrição em Santo André (demonstração)">
+<meta property="og:description" content="Demonstração de como o site de Clínica ITA multidisciplinar poderia ser, criada pela Crya. Não é o site oficial.">
+<meta property="og:url" content="https://lukguima.github.io/amostras-crya/clinica-ita-multidisciplinar-9aa4fa/">
+<meta property="og:image" content="https://lukguima.github.io/amostras-crya/clinica-ita-multidisciplinar-9aa4fa/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lukguima.github.io/amostras-crya/clinica-ita-multidisciplinar-9aa4fa/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Modelo v3: topo fixo com zoom na foto ao rolar e pequenos efeitos até o fim. Sem JS ou com pouco movimento pedido,
+   tudo aparece parado e legível (nada depende da animação para ser visto). */
+:root{
+  --navy:#1E3563; --navy-d:#142240; --on-d:#D0D3D9; --on-d2:#AFB4BE; --em-d:#B8BDC6;
+  --bg:#F7F5F0; --bg2:#EFECE4; --ink:#17201C; --muted:#5E665F; --line:#DDD8CC;
+  --serif:"Fraunces",Georgia,serif; --sans:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(20px,5vw,80px); --max:1180px; --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+em{font-style:italic;color:var(--navy)}
+
+.progresso{position:fixed;inset:0 0 auto 0;height:3px;background:var(--navy);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+/* aviso de demonstração: selo fixo no canto, nunca escondido pelo menu */
+.demo{position:fixed;left:16px;bottom:16px;z-index:55;max-width:min(420px,calc(100% - 110px));background:var(--navy-d);color:var(--on-d);font-size:12px;line-height:1.4;padding:8px 14px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.demo a{color:#fff;text-decoration:underline}
+
+/* topo */
+#topo{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s,color .4s;color:#fff}
+#topo.rolou{background:rgba(247,245,240,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.sem-foto #topo,.sem-foto-pg #topo{color:var(--ink)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.marca{display:flex;align-items:center;gap:12px;min-width:0}
+.marca span{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.marca b{font:600 16px var(--sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.marca small{font-size:12px;opacity:.75;letter-spacing:.06em;text-transform:uppercase}
+.lg{width:44px;height:44px;border-radius:50%;overflow:hidden;background:#fff;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.06)}
+.lg img{width:100%;height:100%;object-fit:contain}
+.lg.mono{background:var(--navy);color:#fff;display:grid;place-items:center;font:600 17px/1 var(--serif)}
+nav{display:flex;align-items:center;gap:22px}
+nav .lk{font-size:14.5px;font-weight:500;opacity:.85;transition:opacity .2s}
+nav .lk:hover{opacity:1}
+@media (max-width:860px){nav .lk{display:none}}
+
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;font:600 14.5px var(--sans);padding:14px 24px;border-radius:999px;transition:transform .35s var(--ease),box-shadow .35s;box-shadow:0 10px 30px -12px var(--navy)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px -14px var(--navy)}
+.btn svg{width:18px;height:18px}
+.btn.claro{background:rgba(255,255,255,.14);color:inherit;border:1px solid currentColor;box-shadow:none;backdrop-filter:blur(6px)}
+#topo .btn{padding:10px 18px;font-size:13.5px}
+
+/* hero: fica preso enquanto a foto cresce */
+.hero{position:relative;height:190vh}
+.hero-palco{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;align-items:end}
+.hero-foto{position:absolute;inset:0;margin:0}
+.hero-foto img{width:100%;height:100%;object-fit:cover;transform-origin:50% 35%;will-change:transform}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.05) 35%,rgba(0,0,0,.62) 100%)}
+.hero-foto figcaption{position:absolute;right:var(--pad);bottom:28px;z-index:2;color:#fff;font-size:12.5px;opacity:.8;letter-spacing:.04em}
+.hero-escuro{position:absolute;inset:0;background:var(--navy-d);opacity:0;pointer-events:none;z-index:1}
+.hero-txt{position:relative;z-index:2;color:#fff;padding:0 var(--pad) clamp(48px,10vh,110px);max-width:calc(var(--max) + 2*var(--pad));width:100%;margin:0 auto}
+.eyebrow{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;margin-bottom:18px}
+h1{font:400 clamp(42px,7.4vw,104px)/1 var(--serif);letter-spacing:-.02em;max-width:13ch}
+h1 em{color:inherit;font-style:italic;opacity:.92}
+.lead{max-width:52ch;margin-top:22px;font-size:clamp(16px,1.6vw,19px);opacity:.92}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.nota{display:flex;align-items:center;gap:16px;margin-top:34px}
+.nota strong{font:400 52px/1 var(--serif)}
+.nota .estrelas{letter-spacing:3px;font-size:15px}
+.nota p{font-size:13.5px;opacity:.8;max-width:30ch}
+.rolar{position:absolute;left:50%;bottom:18px;z-index:2;width:22px;height:36px;border:2px solid rgba(255,255,255,.7);border-radius:12px;transform:translateX(-50%)}
+.rolar::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:desce 1.6s var(--ease) infinite}
+@keyframes desce{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,12px)}}
+/* sem foto: hero de cor, mais baixo */
+.hero.sem-foto{height:auto}
+.hero.sem-foto .hero-palco{position:relative;height:auto;min-height:88vh;background:radial-gradient(120% 90% at 85% 10%,var(--navy) 0%,var(--navy-d) 60%)}
+.hero.sem-foto .rolar{display:none}
+
+section{padding:clamp(80px,12vw,150px) 0;position:relative}
+.sec-cab{display:grid;grid-template-columns:1.1fr 1fr;gap:28px 60px;align-items:end;margin-bottom:clamp(40px,6vw,70px)}
+.sec-cab h2,.titulo-sec{font:400 clamp(34px,5vw,64px)/1.04 var(--serif);letter-spacing:-.015em}
+.sec-cab p{color:var(--muted);max-width:46ch}
+@media (max-width:760px){.sec-cab{grid-template-columns:1fr}}
+
+/* números que contam */
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.numeros>div{padding:34px 26px;border-right:1px solid var(--line)}
+.numeros>div:last-child{border-right:0}
+.numeros b{display:block;font:400 clamp(44px,6vw,72px)/1 var(--serif);color:var(--navy)}
+.numeros b.t{font-size:clamp(30px,3.6vw,44px);line-height:1.1}
+.numeros span{display:block;margin-top:10px;color:var(--muted);font-size:14.5px}
+
+/* áreas */
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.areas{grid-template-columns:1fr}}
+.area{position:relative;background:#fff;border-radius:22px;padding:34px 30px 32px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
+.area:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.25)}
+.area::before{content:"";position:absolute;inset:auto -30% -60% auto;width:220px;height:220px;border-radius:50%;background:var(--navy);opacity:.07;transition:transform .8s var(--ease)}
+.area:hover::before{transform:scale(1.6)}
+.area .n{font:400 15px var(--serif);color:var(--navy)}
+.area svg{width:30px;height:30px;stroke:var(--navy);fill:none;stroke-width:1.5;margin:22px 0 18px}
+.area h3{font:400 26px/1.15 var(--serif);margin-bottom:10px}
+.area p{color:var(--muted);font-size:15px}
+
+/* galeria com parallax */
+.galeria{display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}
+.galeria figure{position:relative;overflow:hidden;border-radius:22px;margin:0;min-height:300px;grid-column:span 6}
+.galeria.g1 figure{grid-column:span 12;min-height:520px}
+.galeria.g3 figure:first-child{grid-column:span 12;min-height:480px}
+.galeria.g4 figure:nth-child(1),.galeria.g4 figure:nth-child(4){grid-column:span 7}
+.galeria.g4 figure:nth-child(2),.galeria.g4 figure:nth-child(3){grid-column:span 5}
+@media (max-width:760px){.galeria figure{grid-column:span 12!important;min-height:260px}}
+.galeria img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.galeria figcaption{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.9);color:var(--ink);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+
+/* depoimentos */
+.dep{background:var(--navy-d);color:var(--on-d)}
+.dep .sec-cab p,.dep .fonte{color:var(--on-d2)}
+.dep em{color:var(--em-d)}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.cartao{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:30px}
+.cartao blockquote{font:400 21px/1.45 var(--serif);color:#fff}
+.cartao footer{margin-top:22px;display:flex;flex-direction:column;font-size:13.5px}
+.cartao footer b{color:#fff;font-weight:600}
+.fonte{margin-top:28px;font-size:14px}
+.fonte a{text-decoration:underline}
+
+/* passos com linha que se desenha */
+.passos{position:relative;display:grid;gap:clamp(30px,5vw,56px);padding-left:56px;max-width:780px}
+.passos::before,.passos .trilha{content:"";position:absolute;left:17px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.passos .trilha{background:var(--navy);transform-origin:50% 0;transform:scaleY(1)}
+.passo{position:relative;counter-increment:passo}
+.passo::before{content:counter(passo);position:absolute;left:-56px;top:0;width:36px;height:36px;border-radius:50%;background:var(--bg);border:2px solid var(--navy);color:var(--navy);display:grid;place-items:center;font:600 15px var(--sans)}
+.passo h3{font:400 30px/1.15 var(--serif);margin-bottom:8px}
+.passo p{color:var(--muted);max-width:52ch}
+
+/* contato */
+.contato{display:grid;grid-template-columns:1fr 1.1fr;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -50px rgba(0,0,0,.35)}
+@media (max-width:860px){.contato{grid-template-columns:1fr}}
+.contato .info{padding:clamp(32px,5vw,60px)}
+.contato h2{font:400 clamp(34px,4.6vw,56px)/1.05 var(--serif);margin-bottom:28px}
+.linha{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.linha svg{width:22px;height:22px;flex:none;stroke:var(--navy);fill:none;stroke-width:1.6;margin-top:3px}
+.linha small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.contato .acoes{margin-top:26px}
+.contato iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3)}
+
+.rodape{padding:34px 0 90px;font-size:13px;color:var(--muted)}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.zap{position:fixed;right:20px;bottom:20px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.35);transition:transform .3s var(--ease)}
+.zap:hover{transform:scale(1.08)}
+.zap svg{width:30px;height:30px}
+</style>
+</head>
+<body>
+<div class="progresso" id="progresso" aria-hidden="true"></div>
+<div class="demo">Demonstração criada pela Crya para Clínica ITA multidisciplinar. Não é o site oficial. <a href="https://crya.app.br">crya.app.br</a></div>
+
+<header id="topo">
+  <div class="wrap topo">
+    <a href="#" class="marca"><span class="lg mono" aria-hidden="true">CI</span><span><b>Clínica ITA multidisciplinar</b><small>Nutrição</small></span></a>
+    <nav>
+      <a class="lk" href="#atuacao">Especialidades</a>
+      <a class="lk" href="#escritorio">Consultório</a>
+      <a class="lk" href="#avaliacoes">Avaliações</a>
+      <a class="lk" href="#contato">Contato</a>
+      <a class="btn" href="https://wa.me/5511934439003?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero " id="hero">
+  <div class="hero-palco">
+    <figure class="hero-foto"><img id="heroimg" src="img/hero.jpg" alt="Clínica ITA multidisciplinar"></figure>
+    <div class="hero-escuro" id="heroescuro"></div>
+    <div class="hero-txt" id="herotxt">
+      <div class="eyebrow">Nutrição · Santo André, SP</div>
+      <h1>Cuidado <em>multidisciplinar</em> para sua família</h1>
+      <p class="lead">Clínica em Santo André com nutrição, psicologia, neuropsicologia, fonoaudiologia e terapia ocupacional. Nota 4,7 em 111 avaliações no Google, com atendimento infantil e adulto.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5511934439003?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Conversar pelo WhatsApp</a>
+        <a class="btn claro" href="#avaliacoes">Ver avaliações</a>
+      </div>
+      <div class="nota rv"><strong>4,7</strong><div><div class="estrelas" aria-hidden="true">★★★★★</div><p>Média no Google, a partir de 111 avaliações de clientes.</p></div></div>
+    </div>
+    <span class="rolar" aria-hidden="true"></span>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="numeros">
+      <div class="rv"><b>4,7</b><span>de nota média no Google, a partir das avaliações de clientes</span></div>
+      <div class="rv"><b>111</b><span>avaliações públicas de clientes no Google</span></div>
+      <div class="rv"><b class="t">Santo André</b><span>Consultório no bairro Jardim, em Santo André, SP</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="atuacao">
+  <div class="wrap">
+    <div class="sec-cab">
+      <h2 class="rv">Como posso<br><em>te ajudar</em></h2>
+      <p class="rv">Acompanhamento nutricional próximo, com plano alimentar feito para a sua rotina e ajustes a cada retorno.</p>
+    </div>
+    <div class="areas">
+      <article class="area rv"><span class="n">01</span><svg viewBox="0 0 24 24"><path d="M4 21h16M6 21V10m12 11V10M3 10l9-6 9 6M10 21v-5h4v5"/></svg><h3>Psicologia infantil e adulta</h3><p>Atendimento psicológico para crianças e adultos, citado pelos pacientes como cuidadoso, respeitoso e atencioso.</p></article>
+      <article class="area rv"><span class="n">02</span><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V4h8v3M3 12h18"/></svg><h3>Neuropsicologia e avaliação</h3><p>Sessões de avaliação neuropsicológica e psicológica, com acompanhamento até o início do tratamento.</p></article>
+      <article class="area rv"><span class="n">03</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3>Nutrição</h3><p>Atendimento nutricional na mesma clínica, junto de psicologia, fonoaudiologia, terapia ocupacional e psicopedagogia.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="escritorio" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-cab">
+      <h2 class="rv">Conheça o<br><em>consultório</em></h2>
+      <p class="rv">Fotos do perfil público do consultório no Google.</p>
+    </div>
+    <div class="galeria g1">
+      <figure class="rv"><img data-par src="img/g1.jpg" alt="Corredor e sala de espera" loading="lazy"><figcaption>Corredor e sala de espera</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="dep">
+  <div class="wrap">
+    <div class="sec-cab">
+      <h2 class="rv">O que os clientes<br><em>dizem</em></h2>
+      <p class="rv">Trechos de avaliações públicas deixadas no perfil do consultório no Google.</p>
+    </div>
+    <div class="cartoes">
+      <article class="cartao rv"><blockquote>“Tratou meu filho com muito respeito, recomendo demais!!!”</blockquote><footer><b>Tainá D.</b><span>Avaliação no Google</span></footer></article>
+      <article class="cartao rv"><blockquote>“A clínica é impecável, todos são muito receptivos e acolhedores.”</blockquote><footer><b>Debora C.</b><span>Avaliação no Google</span></footer></article>
+      <article class="cartao rv"><blockquote>“Excelente lugar, ótimo atendimento ❤️ profissionais bem capacitado tanto atendimento com infantil tanto com adultos”</blockquote><footer><b>Renato S.</b><span>Avaliação no Google</span></footer></article>
+      <article class="cartao rv"><blockquote>“Ambiente muito acolhedor, profissionais simpáticas.”</blockquote><footer><b>Prô D.</b><span>Avaliação no Google</span></footer></article>
+      <article class="cartao rv"><blockquote>“Clínica maravilhosa, acolhedora, indico muito.”</blockquote><footer><b>Cleide S.</b><span>Avaliação no Google</span></footer></article>
+    </div>
+    <p class="fonte rv">4,7 de média em 111 avaliações. <a href="https://www.google.com/maps?cid=17962846212046366683" target="_blank" rel="noopener">Ver todas no Google</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-cab">
+      <h2 class="rv">Como funciona o<br><em>primeiro contato</em></h2>
+      <p class="rv">Sem complicação para começar. Você conta o seu objetivo e sai da primeira consulta sabendo o que fazer.</p>
+    </div>
+    <div class="passos" id="passos"><span class="trilha" id="trilha"></span>
+      <div class="passo rv"><h3>Você agenda a consulta</h3><p>Escolhe o melhor horário pelo WhatsApp, presencial ou online, se o consultório oferecer.</p></div>
+      <div class="passo rv"><h3>Avaliação completa</h3><p>Conversa sobre rotina, histórico e objetivos, com avaliação para montar um plano que caiba no seu dia a dia.</p></div>
+      <div class="passo rv"><h3>Plano e acompanhamento</h3><p>Você recebe o plano alimentar e volta nos retornos para ajustar o que for preciso.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="contato rv">
+      <div class="info">
+        <h2>Vamos cuidar da<br>sua <em>alimentação</em>?</h2>
+        <div class="linha"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Endereço</small>R. Alm. Protógenes, 289 - Sl 96 / 97 - Jardim, Santo André - SP, 09090-760</div></div>
+        <div class="linha"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><div><small>WhatsApp e telefone</small>(11) 93443-9003</div></div>
+        <div class="linha"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horário</small>Seg a Qui: 08:00–18:00 · Sex: 08:00–17:00 · Sáb: 08:00–12:00 · Dom: fechado</div></div>
+        <div class="acoes"><a class="btn" href="https://wa.me/5511934439003?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar pelo WhatsApp</a></div>
+      </div>
+      <iframe loading="lazy" title="Mapa de Clínica ITA multidisciplinar" src="https://maps.google.com/maps?q=Cl%C3%ADnica%20ITA%20multidisciplinar%2C%20R.%20Alm.%20Prot%C3%B3genes%2C%20289%20-%20Sl%2096%20/%2097%20-%20Jardim%2C%20Santo%20Andr%C3%A9%20-%20SP%2C%2009090-760&amp;z=16&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap"><span>© Clínica ITA multidisciplinar · Santo André-SP</span><span>Prévia de site feita pela <a href="https://crya.app.br" style="text-decoration:underline">Crya</a> · fotos e avaliações do perfil público no Google</span></div>
+</footer>
+
+<a class="zap" href="https://wa.me/5511934439003?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var topo = document.getElementById('topo'), hero = document.getElementById('hero');
+  var semFoto = hero.classList.contains('sem-foto');
+  if (semFoto) document.documentElement.classList.add('sem-foto-pg');
+  var barra = document.getElementById('progresso');
+  function aoRolar(){
+    var limite = semFoto ? 8 : hero.offsetHeight - innerHeight - 20;
+    topo.classList.toggle('rolou', scrollY > limite);
+    var total = document.documentElement.scrollHeight - innerHeight;
+    barra.style.transform = 'scaleX(' + (total > 0 ? scrollY / total : 0) + ')';
+  }
+  addEventListener('scroll', aoRolar, {passive:true}); aoRolar();
+
+  /* Sem animação para robôs/captura (a prévia do WhatsApp), para quem pede menos movimento ou se o GSAP não carregou. */
+  if (navigator.webdriver || matchMedia('(prefers-reduced-motion: reduce)').matches || !window.gsap || !window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  var img = document.getElementById('heroimg'), txt = document.getElementById('herotxt');
+
+  /* entrada do topo */
+  gsap.from('#herotxt > *', {y:40, opacity:0, duration:1.1, stagger:.1, ease:'power3.out', delay:.15});
+  if (img) {
+    gsap.from(img, {scale:1.18, duration:2.2, ease:'power2.out'});
+    /* rolando: a foto aproxima devagar, o texto sobe e some, a tela escurece na cor da marca */
+    var tl = gsap.timeline({scrollTrigger:{trigger:hero, start:'top top', end:'bottom bottom', scrub:.6}});
+    tl.to(img, {scale:1.35, ease:'none'}, 0)
+      .to(txt, {yPercent:-35, opacity:0, ease:'none'}, 0)
+      .to('#heroescuro', {opacity:.55, ease:'none'}, .35);
+  }
+
+  /* blocos aparecem de baixo para cima, em sequência */
+  gsap.utils.toArray('main section .rv, .area, .cartao, .passo, .numeros > div, .galeria figure').forEach(function(el, i){
+    gsap.from(el, {y:46, opacity:0, duration:1, ease:'power3.out', scrollTrigger:{trigger:el, start:'top 90%'}});
+  });
+  /* números contam do zero */
+  document.querySelectorAll('.numeros b').forEach(function(b){
+    var bruto = b.textContent.trim(), m = bruto.match(/^([\d.]+)(,(\d+))?$/);
+    if (!m) return;
+    var alvo = parseFloat(m[1].replace(/\./g, '') + (m[3] ? '.' + m[3] : '')), casas = m[3] ? m[3].length : 0, obj = {v:0};
+    gsap.to(obj, {v:alvo, duration:1.8, ease:'power2.out', scrollTrigger:{trigger:b, start:'top 88%'},
+      onUpdate:function(){ b.textContent = obj.v.toLocaleString('pt-BR', {minimumFractionDigits:casas, maximumFractionDigits:casas}); }});
+  });
+  /* galeria em parallax, cada foto num ritmo */
+  gsap.utils.toArray('.galeria img').forEach(function(im, i){
+    gsap.fromTo(im, {yPercent:-6, scale:1.12}, {yPercent:6, scale:1, ease:'none', scrollTrigger:{trigger:im.parentNode, start:'top bottom', end:'bottom top', scrub:true}});
+  });
+  /* depoimentos deslizam de lados alternados */
+  gsap.utils.toArray('.cartao').forEach(function(c, i){
+    gsap.fromTo(c, {x: i % 2 ? 40 : -40}, {x:0, ease:'none', scrollTrigger:{trigger:c, start:'top bottom', end:'center 60%', scrub:true}});
+  });
+  /* a linha do passo a passo se desenha conforme a leitura */
+  gsap.fromTo('#trilha', {scaleY:0}, {scaleY:1, ease:'none', scrollTrigger:{trigger:'#passos', start:'top 75%', end:'bottom 55%', scrub:true}});
+  /* contato: o cartão cresce de leve ao chegar */
+  gsap.fromTo('.contato', {scale:.94}, {scale:1, ease:'none', scrollTrigger:{trigger:'.contato', start:'top bottom', end:'top 55%', scrub:true}});
+})();
+</script>
+</body>
+</html>
